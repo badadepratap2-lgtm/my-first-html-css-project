@@ -1,0 +1,69 @@
+body{
+    background-color: rgb(216, 194, 194);
+    display:flex;
+    justify-content:center;
+}
+#pb{
+    background-color: rgb(169, 162, 168);
+    height:300px;
+    width:350px;
+    align-self:center;
+    border-radius:25px;
+    position:relative;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#form{
+    background-color: rgb(158, 124, 98);
+display:flex;
+height: 350px;
+width:400px;
+justify-content:center;
+border-radius:25px;
+}
+#b{
+    background-color: rgb(2, 28, 28);
+    color:white;
+    height:250px;
+    width:300px;
+    border-radius:25px;
+ padding-left:25px;
+ padding-top:25px;
+}
+input{
+    margin-top:5px;
+    margin-bottom:5px;
+    padding-left:20px;
+    
+}
+button{
+    margin-top:10px;
+    border-radius:25px;
+    margin-right:20px;
+    background-color:rgb(155, 155, 183);
+    color:white;
+}
+
+@keyframes Animation{
+    from{
+        background-color: rgb(175, 175, 190);
+    }
+    to{
+        background-color: rgb(208, 201, 199);
+    }
+}
+button:hover{
+    background-color: beige;
+   color:black;
+   animation-name:Animation;
+   animation-duration:0.25s;
+   animation-iteration-count:infinite;
+   animation-delay:0.25s;
+   cursor:pointer
+}
+button:active{
+    background-color: rgb(48, 228, 12);
+    font-size:10px;
+}
